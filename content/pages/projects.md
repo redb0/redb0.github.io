@@ -15,6 +15,7 @@ Description: Проекты Python-разработчика: OSS, корпора
 - [Система раскроя круглых сеток](#mesh)
 - [Стоматологическая система постановки диагнозов](#dental)
 - [Раскрой слитка](#oci)
+- [Open Source](#open-source)
 
 ## OSS мониторинга сетевых элементов {#oss}
 
@@ -264,3 +265,33 @@ Desktop-приложение оптимизирует последователь
 <img src="https://img.shields.io/badge/Python-999999?logo=python" title="Python" alt="Python" height="40"/>
 <img src="https://img.shields.io/badge/PyQt-999999?logo=qt" title="PyQt" alt="PyQt" height="40"/>
 <img src="https://img.shields.io/badge/SQLite-999999?logo=sqlite" title="SQLite" alt="SQLite" height="40"/>
+
+----------
+
+## Open Source {#open-source}
+
+Свои библиотеки и инструменты:
+
+- [fastapi-logger](https://github.com/redb0/fastapi-logger) — структурные логи
+  и middleware для FastAPI с интеграцией Sentry. Python, structlog.
+- [glab-release-notes](https://github.com/redb0/glab-release-notes) — CLI для
+  GitLab CI: собирает release notes из смерженных MR, раздел задаёт метка,
+  запись — однострочная цитата из MR. Python.
+- [day-recap](https://github.com/redb0/day-recap) — локальный журнал рабочего
+  дня: собирает git, Cursor, OpenCode и Telegram в один подтверждённый блок
+  ежедневной заметки Obsidian. Python.
+- [skills](https://github.com/redb0/skills) — скиллы для ИИ-агентов: оценивают
+  формулировку задачи или бага и предлагают переписанный вариант.
+- [mixologist](https://github.com/redb0/mixologist) — в работе: домашняя база
+  коктейлей. Go, PostgreSQL, testcontainers.
+
+Вклад в чужие проекты:
+
+- [mokevnin/dev-quality-gates](https://github.com/mokevnin/dev-quality-gates/pulls?q=is%3Apr+author%3Aredb0+is%3Amerged) —
+  каталог инструментов контроля качества: ansible-lint, совместимость ty
+  с плагинами mypy, commitizen, mermaid-lint.
+
+Учебные материалы, по которым преподавал в СФУ:
+
+- [python-bp](https://github.com/redb0/python-bp) — курс основ программирования на Python
+- [aads](https://github.com/redb0/aads) — алгоритмы и структуры данных
