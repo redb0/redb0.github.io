@@ -17,7 +17,7 @@ DELETE_OUTPUT_DIRECTORY = True
 # Following items are often useful when publishing
 
 # DISQUS_SITENAME = ""
-# GOOGLE_ANALYTICS = ""
+GOOGLE_ANALYTICS = "G-SVL6RKRGDS"
 
 HOSTING_NAME = "GitHub Pages"
 HOSTING_URL = "https://pages.github.com/"
