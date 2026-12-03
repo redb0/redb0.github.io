@@ -5,7 +5,7 @@ Description: Python-разработчик, Москва. Backend: FastAPI, gRPC
 
 Python-разработчик, сейчас ведущий инженер в [НТР](https://mwnts.ru/). Backend: Python, FastAPI, gRPC, FastStream, PostgreSQL, ClickHouse. Проектирую микросервисы, занимаюсь производительностью и веду небольшую backend-команду.
 
-Открыт к предложениям: удалённо или гибрид, Москва.
+Открыт к предложениям: удалённо, Москва.
 
 ## Контакты {#contacts}
 

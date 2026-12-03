@@ -27,9 +27,14 @@ Description: Проекты Python-разработчика: OSS, корпора
 
 - Спроектировал сервисы обработки аварий и рефакторил распределённый монолит
   (чистая архитектура, mypy, ruff, ADR)
-- Оптимизировал API: запросы с 2 с до 200 мс (в 8–10 раз)
-- Перевёл микросервис подписок с Celery на FastStream: производительность выросла
-  в 80 раз, потребление ресурсов снизилось в 5 раз при нагрузке около 5000 RPS
+- Спроектировал сервис корреляции аварий: связывает зависимые аварии с первопричиной
+  в реальном времени, защищён от дублей и событий не по порядку, поиск связанных
+  аварий занимает миллисекунды
+- Разработал на Go микросервис аутентификации клиентов сетевого элемента: gRPC,
+  access JWT (ES256) и refresh-токены
+- Оптимизировал API под нагрузку около 5000 RPS: запросы с 2 с до 200 мс (в 8–10 раз)
+- Перевёл сервис подписок с Celery на FastStream: пропускная способность с 1,4
+  до 116 сообщений в секунду, CPU под нагрузкой в 8 раз ниже
 - Заменил самописный Django API Gateway на gRPC-Gateway: новое API с 2 часов
   до 2–3 минут
 
@@ -37,6 +42,7 @@ Description: Проекты Python-разработчика: OSS, корпора
 работали 3 мини-команды (~25 человек).
 
 <img src="https://img.shields.io/badge/Python-999999?logo=python" title="Python" alt="Python" height="40"/>
+<img src="https://img.shields.io/badge/Go-999999?logo=go" title="Go" alt="Go" height="40"/>
 <img src="https://img.shields.io/badge/gRPC-999999?logo=grpc" title="gRPC" alt="gRPC" height="40"/>
 <img src="https://img.shields.io/badge/FastStream-999999" title="FastStream" alt="FastStream" height="40"/>
 <img src="https://img.shields.io/badge/PostgreSQL-999999?logo=postgresql" title="PostgreSQL" alt="PostgreSQL" height="40"/>
